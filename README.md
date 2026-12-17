@@ -1,4 +1,4 @@
-# Deucarian Pointer Capture
+# KernKit Pointer Capture
 
 ## Asset selection and project defaults
 
@@ -8,11 +8,11 @@ Project defaults are configurable without a scene object. An optional controller
 
 ## Install
 
-Install the package through the Deucarian Package Installer or add its Git URL to the Unity package manifest. The package requires `com.deucarian.editor` only for its editor management surface; the runtime assembly is input-system agnostic.
+Install the package through KernKit Package Installer or add its Git URL to the Unity package manifest. The package requires `com.deucarian.editor` only for its editor management surface; the runtime assembly is input-system agnostic.
 
 Open the package window at:
 
-**Deucarian Control Center > Experience > Pointer Capture**
+**KernKits Control Center > Experience > Pointer Capture**
 
 Configuration, runtime status, validation, and fix actions all live in this one window.
 
