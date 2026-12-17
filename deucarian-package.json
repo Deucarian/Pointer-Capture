@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.pointer-capture",
-  "displayName": "Deucarian Pointer Capture",
+  "displayName": "KernKit Pointer Capture",
   "ownedCapabilities": [
     "pointer-capture"
   ],
